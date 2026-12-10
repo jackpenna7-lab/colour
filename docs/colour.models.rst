@@ -697,6 +697,18 @@ Opto-Electronic Transfer Functions
     oetf_inverse_H273_LogSqrt
     oetf_SMPTE240M
 
+Electrical-Electrical Transfer Functions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+``colour.models``
+
+.. currentmodule:: colour.models
+
+.. autosummary::
+    :toctree: generated/
+
+    eetf_BT2390
+
 Electro-Optical Transfer Functions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
