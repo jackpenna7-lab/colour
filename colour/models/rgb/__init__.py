@@ -261,6 +261,7 @@ from .datasets import (
 
 # isort: split
 
+from .bratkova2009 import RGB_to_oRGB, oRGB_to_RGB
 from .cmyk import CMY_to_CMYK, CMY_to_RGB, CMYK_to_CMY, RGB_to_CMY
 from .common import XYZ_to_sRGB, sRGB_to_XYZ
 from .cylindrical import (
@@ -568,6 +569,10 @@ __all__ += [
     "RGB_to_HCL",
     "RGB_to_HSL",
     "RGB_to_HSV",
+]
+__all__ += [
+    "RGB_to_oRGB",
+    "oRGB_to_RGB",
 ]
 __all__ += [
     "IHLS_to_RGB",

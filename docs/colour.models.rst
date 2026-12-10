@@ -998,6 +998,19 @@ IHLS - Hanbury (2003)
     IHLS_to_RGB
     RGB_to_IHLS
 
+oRGB - Bratkova, Boulos and Shirley (2009)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+``colour``
+
+.. currentmodule:: colour
+
+.. autosummary::
+    :toctree: generated/
+
+    oRGB_to_RGB
+    RGB_to_oRGB
+
 Recommendation ITU-T H.273 Code points for Video Signal Type Identification
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 

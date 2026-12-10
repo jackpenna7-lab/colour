@@ -254,6 +254,7 @@ from .rgb import (
     RGB_to_HSV,
     RGB_to_ICtCp,
     RGB_to_IHLS,
+    RGB_to_oRGB,
     RGB_to_Prismatic,
     RGB_to_RGB,
     RGB_to_XYZ,
@@ -411,6 +412,7 @@ from .rgb import (
     ootf_inverse,
     ootf_inverse_BT2100_HLG,
     ootf_inverse_BT2100_PQ,
+    oRGB_to_RGB,
     primaries_whitepoint,
     sRGB_to_XYZ,
 )
@@ -693,6 +695,7 @@ __all__ += [
     "RGB_to_HSV",
     "RGB_to_ICtCp",
     "RGB_to_IHLS",
+    "RGB_to_oRGB",
     "RGB_to_Prismatic",
     "RGB_to_RGB",
     "RGB_to_XYZ",
@@ -850,6 +853,7 @@ __all__ += [
     "ootf_inverse",
     "ootf_inverse_BT2100_HLG",
     "ootf_inverse_BT2100_PQ",
+    "oRGB_to_RGB",
     "primaries_whitepoint",
     "sRGB_to_XYZ",
 ]
